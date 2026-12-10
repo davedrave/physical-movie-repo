@@ -1,6 +1,46 @@
+Movies:
+- title: Blade Runner 2049
+  year: 2017
+  format: 4K
+  type: Movie
+- title: Indiana Jones and the Last Crusade
+  year: 1989
+  format: 4K
+  type: Movie
 Shows:
+- title: Mad Men
+  season: 1
+  year: 2007
+  format: Blu-ray
+  type: Show
 - title: Mad Men
   season: 6
   year: 2013
   format: Blu-ray
   type: Show
+- title: Mad Men
+  season: 7
+  year: 2014
+  format: Blu-ray
+  type: Show
+- title: Band of Brothers
+  season: Miniseries
+  year: 2001
+  format: Blu-ray
+  type: Show
+Records:
+- title: In Utero
+  artist: Nirvana
+  year: 1993
+  format: Vinyl
+  type: Record
+- title: The Colour and the Shape
+  artist: Foo Fighters
+  year: 1997
+  format: Vinyl
+  type: Record
+- title: Foo Fighters
+  artist: Foo Fighters
+  year: 1995
+  format: Vinyl
+  type: Record
