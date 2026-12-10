@@ -335,6 +335,22 @@ Movies:
   year: 1990
   format: 4K
   type: Movie
+- title: The Silence of the Lambs
+  year: 1991
+  format: Blu-ray
+  type: Movie
+- title: The Sixth Sense
+  year: 1999
+  format: 4K
+  type: Movie
+- title: Desperate Hours
+  year: 1990
+  format: DVD
+  type: Movie
+- title: The Mummy Returns
+  year: 2001
+  format: 4K
+  type: Movie
 Shows:
 - title: "Cosmos: A Spacetime Odyssey"
   season: 1
