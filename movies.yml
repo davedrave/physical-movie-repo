@@ -155,7 +155,7 @@ Movies:
   year: 2015
   format: 4K
   type: Movie
-- title: Adams Family Values
+- title: Addams Family Values
   year: 1993
   format: 4K
   type: Movie
@@ -241,15 +241,15 @@ Movies:
   type: Movie
 - title: Wall-E
   year: 2008
-  format: 4K
+  format: Blu-ray
   type: Movie
-- title: "Terminator: Genesys"
+- title: "Terminator: Genisys"
   year: 2015
-  format: 4K
+  format: Blu-ray
   type: Movie
 - title: Terminator Salvation
   year: 2009
-  format: 4K
+  format: Blu-ray
   type: Movie
 - title: Saving Private Ryan
   year: 1998
@@ -349,6 +349,18 @@ Movies:
   type: Movie
 - title: The Mummy Returns
   year: 2001
+  format: 4K
+  type: Movie
+- title: Goodfellas
+  year: 1990
+  format: 4K
+  type: Movie
+- title: Full Metal Jacket
+  year: 1987
+  format: 4K
+  type: Movie
+- title: Mrs. Doubtfire
+  year: 1993
   format: 4K
   type: Movie
 Shows:
@@ -492,4 +504,8 @@ Shows:
   year: 2004
   format: DVD
   type: Show
-
+Games:
+- title: The Last of Us
+  year: 2013
+  format: PS3
+  type: Game
