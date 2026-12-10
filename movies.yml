@@ -363,6 +363,10 @@ Movies:
   year: 1993
   format: 4K
   type: Movie
+- title: Once Upon a Time in Hollywood
+  year: 2019
+  format: 4K
+  type: Movie
 Shows:
 - title: "Cosmos: A Spacetime Odyssey"
   season: 1
