@@ -396,7 +396,7 @@ Shows:
 - title: Mad Men
   season: 6
   year: 2013
-  format: Blu-ray
+  format: DVD
   type: Show
 - title: Chernobyl
   season: 1
@@ -511,5 +511,33 @@ Shows:
 Games:
 - title: The Last of Us
   year: 2013
+  format: PS3
+  type: Game
+- title: Red Dead Redemption
+  year: 2010
+  format: PS3
+  type: Game
+- title: "Call of Duty: Modern Warfare 2"
+  year: 2009
+  format: PS3
+  type: Game
+- title: Assassin's Creed III
+  year: 2012
+  format: PS3
+  type: Game
+- title: UFC Undisputed 2010
+  year: 2010
+  format: PS3
+  type: Game
+- title: "James Bond 007: Blood Stone"
+  year: 2010
+  format: PS3
+  type: Game
+- title: "Call of Duty: Black Ops"
+  year: 2010
+  format: PS3
+  type: Game
+- title: "Need for Speed: The Run"
+  year: 2011
   format: PS3
   type: Game
