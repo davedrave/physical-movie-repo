@@ -652,11 +652,13 @@ Records:
   condition: Good
 - title: "Luke's Legacy"
   artist: Luke Kelly with The Dubliners
+  year: 2022
   format: Vinyl
   type: Record
   condition: Good
 - title: The Collection
   artist: Clannad
+  year: 1988
   format: Vinyl
   type: Record
   condition: Poor
