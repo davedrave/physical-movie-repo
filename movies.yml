@@ -367,6 +367,10 @@ Movies:
   year: 2019
   format: 4K
   type: Movie
+- title: Pulp Fiction
+  year: 1994
+  format: 4K
+  type: Movie
 Shows:
 - title: "Cosmos: A Spacetime Odyssey"
   season: 1
