@@ -32,6 +32,11 @@ Shows:
   year: 2001
   format: Blu-ray
   type: Show
+- title: True Detective
+  season: 1
+  year: 2014
+  format: 4K
+  type: Show
 Records:
 - title: In Utero
   artist: Nirvana
