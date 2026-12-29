@@ -371,6 +371,14 @@ Movies:
   year: 1994
   format: 4K
   type: Movie
+- title: Gladiator
+  year: 2000
+  format: 4K
+  type: Movie
+- title: Michael Collins
+  year: 1996
+  format: 4K
+  type: Movie
 Shows:
 - title: "Cosmos: A Spacetime Odyssey"
   season: 1
