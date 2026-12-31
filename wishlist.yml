@@ -11,6 +11,10 @@ Movies:
   year: 1997
   format: 4K
   type: Movie
+- title: Mrs. Doubtfire
+  year: 1993
+  format: 4K
+  type: Movie
 Shows:
 - title: Mad Men
   season: 1
